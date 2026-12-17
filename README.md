@@ -23,8 +23,14 @@ Ask me about Dart/Flutter and deployments.
 
 * [Chues: Colors and blocks](https://play.google.com/store/apps/details?id=com.faccinengenharia.chues) - Board game inspired on cues and hues, also has a tetris and pyramids mode.
 
+* [Rondello: Quadros Kanban](https://apps.apple.com/in/app/rondello-quadros-da-equipe/id6841755658) - Organization with cards and tasks for teams and individuals.
+
+* [PaperPet](https://apps.apple.com/in/app/paper-pet/id6778514350) - Flutter app that helps manage your pet schedules, like treatment medication and vaccines.
+
+* [Piá](https://apps.apple.com/in/app/pi%C3%A1-games/id6840212074) - Educational games for teenagers.
+  
 # In Progress
 
 * Zonya - Voxel game that offers a amazon immersive experience.
 
-* PaperPet - Flutter app that helps manage your pet schedules, like treatment medication and vaccines.
+
