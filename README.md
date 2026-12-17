@@ -17,7 +17,7 @@ Ask me about Dart/Flutter and deployments.
 
 ## In Production
 
-* [Safra na Mão](safranamao.com.br) - Financial and productive management for farmes with full interface for agronomists and technicians.
+* [Safra na Mão](safranamao.com.br) - Financial and productive management for farmers with full interface for agronomists and technicians.
 
 * Mimic Cards: Impostor - Party game vegas style with Mimic, Guess Who, 20 questions, Impostor and Tic-a-Tac Poker. [Android](https://play.google.com/store/apps/details?id=com.faccingenharia.advinha_me) [iOS](https://apps.apple.com/us/app/mimic-cards-impostor/id6765484481)
 
